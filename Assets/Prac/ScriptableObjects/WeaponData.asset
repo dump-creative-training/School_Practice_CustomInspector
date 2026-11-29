@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: WeaponData
   m_EditorClassIdentifier: Assembly-CSharp::Prac.WeaponData
   attack: 10
+  weaponName: "\u7247\u624B\u5263"
   attackInterval: 1
